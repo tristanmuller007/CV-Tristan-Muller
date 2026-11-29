@@ -6,9 +6,10 @@
 
   const EN = {
     "toolbar.pdf": "Download PDF",
+    "cv.file": "assets/cv/CV-Tristan-Muller-EN.pdf",
 
-    "head.role": "Full-stack<br>development",
-    "head.obj": "Internship · 12 April - 18 June 2027 · Java &amp; web, Agile",
+    "head.role": "Full-stack &amp; AI<br>development",
+    "head.obj": "Internship · 12 April - 18 June 2027 · Web, Java &amp; AI",
 
     "contact.city": "Bourg-en-Bresse, France",
     "contact.phone": "+33 7 49 49 81 37",
@@ -18,7 +19,7 @@
     "skills.tech": "Technical skills",
     "skills.t1": "HTML/CSS, JavaScript, PHP, APIs",
     "skills.t2": "SQL (MySQL), data modelling",
-    "skills.t3": "Java, C++, Arduino, ESP32",
+    "skills.t3": "React Native, TypeScript, Java",
     "skills.t4": "Git / GitHub, Linux, macOS",
     "skills.t5": "AI: ChatGPT, Gemini, Claude",
     "skills.soft": "Soft skills",
@@ -56,10 +57,10 @@
 
     "profile.title": "Profile &amp; motivation",
     "profile.p1": "Former African Karate Champion: from top-level sport I kept rigour and the taste for work done well. I bring that standard to development today, starting from the field and the users.",
-    "profile.p2": "As a Computer Science student, I build complete web applications, from database to interface. I am looking for an internship to develop in Java and web within an Agile team, from design to deployment.",
+    "profile.p2": "As a Computer Science student, I build web and software applications, from front-end to back-end. I want to join a company's IT team to build applications that help its teams.",
 
     "exp.title": "Professional experience",
-    "jA.title": "Founder &amp; freelance web developer",
+    "jA.title": "Founder - entrepreneurial project",
     "jA.where": "Muller Dev Studios - Sole proprietorship (Ain, France)",
     "jA.date": "Since 2025",
     "jA.l1": "Custom websites: client interviews, development, go-live.",
@@ -94,15 +95,14 @@
     "p1.title": "Kliento - Business app: clients &amp; invoices · In progress",
     "p1.l1": "Secure client portal: project tracking, requests and invoices.",
     "p1.l2": "Client needs analysis, data model, external APIs (PHP, SQL).",
-    "p2.title": "Connect Four over Wi-Fi - Arduino / ESP32",
-    "p2.l1": "Wired two ESP32 boards with LED matrices and push buttons.",
-    "p2.l2": "ESP-NOW comms, turn handling and win detection.",
-    "p3.title": "Restaurant website - HTML / CSS",
-    "p3.l1": "Client needs analysis and site architecture design.",
-    "p3.l2": "Integration and testing of the pages, focusing on usability.",
-    "p4.title": "Memorizz - Memory game in Java (Processing)",
-    "p4.l1": "Card-matching game: flipping, pair detection and scoring.",
-    "p4.l2": "Object-oriented Java with Processing, first-year project.",
+    "p2.title": "Carnet - iOS sport &amp; nutrition app · Personal project",
+    "p2.l1": "Tracks workouts, nutrition and weight, works offline.",
+    "p2.l2": "React Native, Expo, TypeScript; local SQLite and Supabase.",
+    "p2.l3": "Figma mockups of every screen before coding, code on GitHub.",
+    "p2.l4": "Unit tests on the logic; AI helps me review and debug.",
+    "p3.title": "Connect Four over Wi-Fi - Arduino / ESP32",
+    "p3.l1": "Two ESP32 boards linked over ESP-NOW, with LED matrices and buttons.",
+    "p3.l2": "Turn handling, win detection, wireless-link testing.",
 
     "a11y.photo": "Photo of Tristan Muller"
   };

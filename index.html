@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap">
 
-  <link rel="stylesheet" href="css/style.css?v=20261130">
+  <link rel="stylesheet" href="css/style.css?v=20261130b">
 </head>
 <body>
 
@@ -24,7 +24,7 @@
       <button type="button" data-lang="fr" aria-pressed="true">FR</button>
       <button type="button" data-lang="en" aria-pressed="false">EN</button>
     </div>
-    <button class="toolbar__btn" type="button" onclick="window.print()" data-i18n="toolbar.pdf">Télécharger en PDF</button>
+    <a class="toolbar__btn" href="assets/cv/CV-Tristan-Muller-FR.pdf" download data-i18n-attr="href:cv.file" data-i18n="toolbar.pdf">Télécharger en PDF</a>
   </div>
 </div>
 
@@ -32,8 +32,8 @@
 
   <header class="band">
     <div class="band__head">
-      <h1 class="band__role" data-i18n="head.role">Développement<br>full stack</h1>
-      <p class="band__obj" data-i18n="head.obj">Stage · du 12 avril au 18 juin 2027 · Java &amp; web, Agile</p>
+      <h1 class="band__role" data-i18n="head.role">Développement<br>full stack &amp; IA</h1>
+      <p class="band__obj" data-i18n="head.obj">Stage · du 12 avril au 18 juin 2027 · Web, Java &amp; IA</p>
     </div>
     <ul class="band__contact">
       <li data-i18n="contact.city">Bourg-en-Bresse (01)</li>
@@ -57,7 +57,7 @@
         <ul class="dots">
           <li data-i18n="skills.t1">HTML/CSS, JavaScript, PHP, API</li>
           <li data-i18n="skills.t2">SQL (MySQL), modèle de données</li>
-          <li data-i18n="skills.t3">Java, C++, Arduino, ESP32</li>
+          <li data-i18n="skills.t3">React Native, TypeScript, Java</li>
           <li data-i18n="skills.t4">Git / GitHub, Linux, macOS</li>
           <li data-i18n="skills.t5">IA : ChatGPT, Gemini, Claude</li>
         </ul>
@@ -112,14 +112,14 @@
       <section data-block="profile">
         <h2 data-i18n="profile.title">Profil &amp; motivation</h2>
         <p class="profile" data-i18n="profile.p1">Ancien champion d'Afrique de karaté, j'ai gardé du sport de haut niveau la rigueur et le goût du travail bien fini. Une exigence que j'applique aujourd'hui au développement, en partant du terrain et des utilisateurs.</p>
-        <p class="profile" data-i18n="profile.p2">Étudiant en BUT Informatique, je conçois des applications web complètes, de la base de données à l'interface. Je cherche un stage pour développer en Java et en web au sein d'une équipe Agile, de la conception jusqu'au déploiement.</p>
+        <p class="profile" data-i18n="profile.p2">Étudiant en BUT Informatique, je développe des applications web et logicielles, du front-end au back-end. Je souhaite rejoindre l'équipe informatique d'une entreprise pour développer des applications utiles aux équipes.</p>
       </section>
 
       <section data-block="experience">
         <h2 data-i18n="exp.title">Expérience professionnelle</h2>
 
         <article class="job">
-          <h3 data-i18n="jA.title">Fondateur &amp; développeur web freelance</h3>
+          <h3 data-i18n="jA.title">Fondateur - projet entrepreneurial</h3>
           <p class="job__where" data-i18n="jA.where">Muller Dev Studios - Entreprise individuelle (Ain)</p>
           <p class="job__date" data-i18n="jA.date">Depuis 2025</p>
           <ul>
@@ -186,26 +186,20 @@
         </article>
 
         <article class="proj">
-          <h3 data-i18n="p2.title">Puissance 4 en Wi-Fi - Arduino / ESP32</h3>
+          <h3 data-i18n="p2.title">Carnet - Application iOS de sport et nutrition · Projet perso</h3>
           <ul>
-            <li data-i18n="p2.l1">Câblage de deux cartes ESP32 avec matrices LED et boutons.</li>
-            <li data-i18n="p2.l2">Communication ESP-NOW, gestion des tours et détection de victoire.</li>
+            <li data-i18n="p2.l1">Suivi des séances, de l'alimentation et du poids, utilisable hors ligne.</li>
+            <li data-i18n="p2.l2">React Native, Expo, TypeScript ; base SQLite locale et Supabase.</li>
+            <li data-i18n="p2.l3">Maquettes Figma de tous les écrans avant de coder, code sur GitHub.</li>
+            <li data-i18n="p2.l4">Tests unitaires de la logique ; l'IA m'aide à relire et déboguer.</li>
           </ul>
         </article>
 
         <article class="proj">
-          <h3 data-i18n="p3.title">Site de restaurant - HTML / CSS</h3>
+          <h3 data-i18n="p3.title">Puissance 4 en Wi-Fi - Arduino / ESP32</h3>
           <ul>
-            <li data-i18n="p3.l1">Analyse du besoin client et conception de l'arborescence du site.</li>
-            <li data-i18n="p3.l2">Intégration et tests des pages, en soignant l'ergonomie.</li>
-          </ul>
-        </article>
-
-        <article class="proj">
-          <h3 data-i18n="p4.title">Memorizz - Jeu de memory en Java (Processing)</h3>
-          <ul>
-            <li data-i18n="p4.l1">Jeu de paires de cartes : retournement, détection des paires et score.</li>
-            <li data-i18n="p4.l2">Programmation orientée objet en Java avec Processing, projet de 1re année.</li>
+            <li data-i18n="p3.l1">Deux cartes ESP32 reliées en ESP-NOW, avec matrices LED et boutons.</li>
+            <li data-i18n="p3.l2">Gestion des tours, détection de victoire, tests de la liaison sans fil.</li>
           </ul>
         </article>
       </section>
@@ -214,6 +208,6 @@
   </div>
 </main>
 
-<script src="js/i18n.js?v=20261130"></script>
+<script src="js/i18n.js?v=20261130b"></script>
 </body>
 </html>
