@@ -142,7 +142,7 @@ h2 {
 }
 .photo {
   display: block;
-  width: 58%;
+  width: 53%;
   aspect-ratio: 1 / 1.04;
   object-fit: cover;
   object-position: center top;
@@ -183,7 +183,7 @@ h2 {
 
 .profile { font-size: .81rem; color: var(--ink); margin-bottom: 5px; }
 
-.job { margin-bottom: 6px; }
+.job { margin-bottom: 5px; }
 .job h3 { font-size: .85rem; font-weight: 700; color: var(--navy); }
 .job__where { font-size: .78rem; font-style: italic; color: var(--muted); }
 .job__date { font-size: .76rem; color: var(--ink); margin-bottom: 2px; }
@@ -208,7 +208,7 @@ h2 {
   margin-top: 1px;
 }
 
-.proj { margin-bottom: 7px; }
+.proj { margin-bottom: 5px; }
 .proj h3 { font-size: .82rem; font-weight: 700; color: var(--navy); margin-bottom: 1px; }
 
 @media screen and (max-width: 680px) {
