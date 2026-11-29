@@ -5,27 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CV - Tristan Muller</title>
   <meta name="description" content="CV de Tristan Muller, étudiant en BUT Informatique à l'IUT Lyon 1.">
-  <!-- Icône d'onglet (PNG + ICO : formats les mieux gérés par Safari) -->
   <link rel="icon" type="image/png" sizes="32x32" href="https://tristanmuller007.github.io/CV-Tristan-Muller/assets/favicon-32.png?v=2">
   <link rel="shortcut icon" href="https://tristanmuller007.github.io/CV-Tristan-Muller/assets/favicon.ico?v=2">
   <link rel="apple-touch-icon" sizes="180x180" href="https://tristanmuller007.github.io/CV-Tristan-Muller/assets/apple-touch-icon.png?v=2">
 
-  <!-- Mêmes typographies que le portfolio -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap">
 
-  <!-- ?v= : numéro de version à changer à chaque mise à jour,
-       pour que les navigateurs (Safari surtout) rechargent le fichier -->
-  <link rel="stylesheet" href="css/style.css?v=20261117">
+  <link rel="stylesheet" href="css/style.css?v=20261129">
 </head>
 <body>
 
-<!-- Barre au-dessus du CV (masquée à l'impression) -->
 <div class="toolbar">
   <a href="https://tristanmuller007.github.io/Portfolio/" class="toolbar__link">← Portfolio</a>
   <div class="toolbar__actions">
-    <!-- Choix de la langue (géré par js/i18n.js) -->
     <div class="lang-switch" role="group" aria-label="Langue / Language">
       <button type="button" data-lang="fr" aria-pressed="true">FR</button>
       <button type="button" data-lang="en" aria-pressed="false">EN</button>
@@ -34,157 +28,154 @@
   </div>
 </div>
 
-<main class="page">
+<main class="cv">
 
-  <!-- ============================ COLONNE GAUCHE ============================ -->
-  <aside class="side">
-    <img class="photo" src="assets/photo.jpg" alt="Photo de Tristan Muller" data-i18n-attr="alt:a11y.photo">
+  <header class="band">
+    <div class="band__head">
+      <h1 class="band__role" data-i18n="head.role">Développement<br>full-stack</h1>
+      <p class="band__obj" data-i18n="head.obj">Stage · 12 avril - 18 juin 2027 · développement web, applications, IA ou UI/UX</p>
+    </div>
+    <ul class="band__contact">
+      <li data-i18n="contact.city">Bourg-en-Bresse (01)</li>
+      <li><a href="tel:+33749498137" data-i18n="contact.phone">07 49 49 81 37</a></li>
+      <li><a href="mailto:tristan@familymuller.me">tristan@familymuller.me</a></li>
+      <li><a href="https://github.com/tristanmuller007" target="_blank" rel="noopener">github.com/tristanmuller007</a></li>
+      <li data-i18n="contact.licence">Permis B · véhiculé</li>
+    </ul>
+  </header>
 
-    <section data-block="contact">
-      <h2>Contact</h2>
-      <ul class="contact">
-        <li><span class="contact__icon" aria-hidden="true">@</span><a href="mailto:tristan@familymuller.me">tristan@familymuller.me</a></li>
-        <li><span class="contact__icon" aria-hidden="true">☎</span><a href="tel:+33749498137" data-i18n="contact.phone">07 49 49 81 37</a></li>
-        <li><span class="contact__icon" aria-hidden="true">⌂</span><span data-i18n="contact.city">Bourg-en-Bresse (01)</span></li>
-        <li><span class="contact__icon" aria-hidden="true">▣</span><a href="https://github.com/tristanmuller007" target="_blank" rel="noopener">github.com/tristanmuller007</a></li>
-        <li><span class="contact__icon" aria-hidden="true">◎</span><a href="https://tristanmuller007.github.io/Portfolio/" target="_blank" rel="noopener" data-i18n="contact.portfolio">Portfolio en ligne</a></li>
-        <li><span class="contact__icon" aria-hidden="true">⛟</span><span data-i18n="contact.licence">Permis B · véhiculé</span></li>
-      </ul>
-    </section>
+  <div class="grid">
 
-    <section data-block="skills-tech">
-      <h2 data-i18n="skills.tech">Compétences techniques</h2>
-      <ul class="dots">
-        <li data-i18n="skills.t1">HTML / CSS, JavaScript, PHP, API</li>
-        <li data-i18n="skills.t2">SQL (MySQL), modèle de données</li>
-        <li data-i18n="skills.t3">Java, C++, Python</li>
-        <li data-i18n="skills.t4">Git / GitHub, JUnit, Linux</li>
-        <li data-i18n="skills.t5">IA : Claude, usage maîtrisé</li>
-      </ul>
-    </section>
+    <aside class="side">
+      <p class="name">Tristan <span>Muller</span></p>
+      <img class="photo" src="assets/photo.jpg" alt="Photo de Tristan Muller" data-i18n-attr="alt:a11y.photo">
 
-    <section data-block="skills-soft">
-      <h2 data-i18n="skills.soft">Compétences humaines</h2>
-      <ul class="dots">
-        <li data-i18n="skills.s1">Recueil et analyse du besoin</li>
-        <li data-i18n="skills.s2">Communication avec des non-techniciens</li>
-        <li data-i18n="skills.s3">Autonomie, gestion des priorités</li>
-        <li data-i18n="skills.s4">Rigueur, contrôle qualité</li>
-        <li data-i18n="skills.s5">Travail en équipe, pédagogie</li>
-      </ul>
-    </section>
-
-    <section data-block="languages">
-      <h2 data-i18n="lang.title">Langues</h2>
-      <div class="lang"><b data-i18n="lang.en">Anglais</b><span data-i18n="lang.native">Langue maternelle</span><i style="--level:100%"></i></div>
-      <div class="lang"><b data-i18n="lang.fr">Français</b><span data-i18n="lang.bilingual">Bilingue</span><i style="--level:100%"></i></div>
-      <div class="lang"><b data-i18n="lang.es">Espagnol</b><span>B2</span><i style="--level:62%"></i></div>
-    </section>
-
-    <section data-block="interests">
-      <h2 data-i18n="int.title">Centres d'intérêt</h2>
-      <p class="subtitle" data-i18n="int.karate">Karaté</p>
-      <ul class="dots">
-        <li data-i18n="int.k1">Champion d'Afrique 2018</li>
-        <li data-i18n="int.k2">Champion d'Afrique du Sud 2015 - 2020</li>
-        <li data-i18n="int.k3">Mondiaux en Suède 2019</li>
-      </ul>
-      <p class="subtitle">Tennis</p>
-      <ul class="dots">
-        <li data-i18n="int.t1">Champion d'Afrique du Sud 2016 - 2019</li>
-      </ul>
-      <p class="subtitle" data-i18n="int.other">Loisirs</p>
-      <ul class="dots">
-        <li data-i18n="int.o1">Handball en compétition</li>
-        <li data-i18n="int.o2">Associations sportives</li>
-        <li data-i18n="int.o3">IA et automatisation</li>
-        <li data-i18n="int.o4">Jeux vidéo</li>
-      </ul>
-    </section>
-
-    <section data-block="education">
-      <h2 data-i18n="edu.title">Formation</h2>
-      <div class="school"><b data-i18n="edu.but">BUT Informatique</b><span data-i18n="edu.but.school">IUT Lyon 1 · Bourg-en-Bresse</span><span data-i18n="edu.but.text">2025 - 2028 · Web, bases de données, tests</span></div>
-      <div class="school"><b data-i18n="edu.bac">Bac STI2D</b><span data-i18n="edu.bac.school">Lycée de la Plaine de l'Ain, Ambérieu-en-Bugey</span><span>2025</span></div>
-    </section>
-  </aside>
-
-  <!-- ============================ COLONNE DROITE ============================ -->
-  <div class="main">
-    <header class="head">
-      <h1>Tristan <span>Muller</span></h1>
-      <p class="head__sub" data-i18n="head.sub">Étudiant en BUT Informatique · IUT Lyon 1</p>
-      <p class="head__status" data-i18n="head.status"><i></i>Disponible pour un stage · 12 avril - 18 juin 2027</p>
-    </header>
-
-    <section data-block="profile">
-      <h2 data-i18n="profile.title">Profil</h2>
-      <p class="profile" data-i18n="profile.text">Ancien champion d'Afrique de karaté, j'ai gardé du sport de haut niveau la <strong>rigueur</strong> et le <strong>goût du travail bien fini</strong>. Étudiant en BUT Informatique, je conçois des <strong>applications web complètes</strong>, de la base de données à l'interface, et j'utilise l'IA de façon maîtrisée pour gagner en efficacité.</p>
-    </section>
-
-    <section data-block="experience">
-      <h2 data-i18n="exp.title">Expérience professionnelle</h2>
-
-      <article class="job">
-        <div class="job__top"><h3 data-i18n="j1.title">Opérateur de production <em>(intérim)</em></h3><span class="date" data-i18n="j1.date">Juillet 2026</span></div>
-        <p class="job__where" data-i18n="j1.where">Caps Packaging · flacons plastique · Ain</p>
-        <ul>
-          <li data-i18n="j1.l1">Conduite de plusieurs souffleuses en autonomie en milieu industriel.</li>
-          <li data-i18n="j1.l2">Contrôle qualité toutes les 2 à 4 h et suivi de la production.</li>
+      <section data-block="skills-tech">
+        <h2 data-i18n="skills.tech">Compétences techniques</h2>
+        <ul class="dots">
+          <li data-i18n="skills.t1">HTML / CSS, JavaScript, PHP, API</li>
+          <li data-i18n="skills.t2">SQL (MySQL), modèle de données</li>
+          <li data-i18n="skills.t3">Java, C++, Python</li>
+          <li data-i18n="skills.t4">Git / GitHub, JUnit, Linux</li>
+          <li data-i18n="skills.t5">IA : Claude, usage maîtrisé</li>
         </ul>
-      </article>
+      </section>
 
-      <article class="job">
-        <div class="job__top"><h3 data-i18n="j2.title">Ouvrier agricole polyvalent</h3><span class="date" data-i18n="j2.date">Été 2025</span></div>
-        <p class="job__where" data-i18n="j2.where">D. Gutzwiller Group · Domaine du Grand Kohlberg, Alsace</p>
-        <ul>
-          <li data-i18n="j2.l1">Entretien de plus de 60 hectares en autonomie.</li>
-          <li data-i18n="j2.l2">Conduite de tracteurs et maintenance préventive des machines.</li>
+      <section data-block="skills-soft">
+        <h2 data-i18n="skills.soft">Compétences humaines</h2>
+        <ul class="dots">
+          <li data-i18n="skills.s1">Recueil et analyse du besoin</li>
+          <li data-i18n="skills.s2">Communication avec des non-techniciens</li>
+          <li data-i18n="skills.s3">Autonomie, gestion des priorités</li>
+          <li data-i18n="skills.s4">Rigueur, contrôle qualité</li>
+          <li data-i18n="skills.s5">Travail en équipe, pédagogie</li>
         </ul>
-      </article>
+      </section>
 
-      <article class="job">
-        <div class="job__top"><h3 data-i18n="j3.title">Opérateur en affinerie de fromages</h3><span class="date" data-i18n="j3.date">Été 2023</span></div>
-        <p class="job__where" data-i18n="j3.where">Fromagerie Antony · Vieux-Ferrette, Alsace</p>
-        <ul>
-          <li data-i18n="j3.l1">Contrôle qualité des produits selon des normes strictes.</li>
-          <li data-i18n="j3.l2">Préparation et expédition des commandes clients.</li>
+      <section data-block="languages">
+        <h2 data-i18n="lang.title">Langues</h2>
+        <div class="lang"><b data-i18n="lang.en">Anglais</b><span data-i18n="lang.native">Langue maternelle</span></div>
+        <div class="lang"><b data-i18n="lang.fr">Français</b><span data-i18n="lang.bilingual">Bilingue</span></div>
+        <div class="lang"><b data-i18n="lang.es">Espagnol</b><span>B2</span></div>
+      </section>
+
+      <section data-block="interests">
+        <h2 data-i18n="int.title">Centres d'intérêt</h2>
+        <p class="subtitle" data-i18n="int.karate">Karaté</p>
+        <ul class="dots">
+          <li data-i18n="int.k1">Champion d'Afrique 2019</li>
+          <li data-i18n="int.k2">Champion d'Afrique du Sud 2015 - 2020</li>
+          <li data-i18n="int.k3">Mondiaux en Suède 2018</li>
         </ul>
-      </article>
-
-      <article class="job">
-        <div class="job__top"><h3 data-i18n="j5.title">Serveur</h3><span class="date" data-i18n="j5.date">Étés 2020 et 2021</span></div>
-        <p class="job__where" data-i18n="j5.where">Sótano Seafood &amp; Sushi · Le Cap, Afrique du Sud</p>
-        <ul>
-          <li data-i18n="j5.l1">Accueil, service et gestion des commandes dans un restaurant très fréquenté.</li>
+        <p class="subtitle">Tennis</p>
+        <ul class="dots">
+          <li data-i18n="int.t1">Champion d'Afrique du Sud 2016 - 2019</li>
         </ul>
-      </article>
-
-      <article class="job">
-        <div class="job__top"><h3 data-i18n="j4.title">Coach de tennis</h3><span class="date">2016 - 2018</span></div>
-        <p class="job__where" data-i18n="j4.where">MTG Tennis · Le Cap, Afrique du Sud</p>
-        <ul>
-          <li data-i18n="j4.l1">Encadrement de 30 jeunes par saison, avec des explications adaptées.</li>
-          <li data-i18n="j4.l2">Organisation et animation des entraînements hebdomadaires.</li>
+        <p class="subtitle" data-i18n="int.other">Loisirs</p>
+        <ul class="dots">
+          <li data-i18n="int.o1">Handball en compétition</li>
+          <li data-i18n="int.o2">Associations sportives</li>
+          <li data-i18n="int.o3">IA et automatisation</li>
+          <li data-i18n="int.o4">Jeux vidéo</li>
         </ul>
-      </article>
-    </section>
+      </section>
 
-    <section data-block="projects">
-      <h2 data-i18n="projects.title">Projets</h2>
-      <div class="projects">
-        <div class="project"><b data-i18n="p1.title">Kliento</b><span class="tag" data-i18n="p1.tag">En cours</span><p data-i18n="p1.text">Application métier de gestion des clients et des factures : portail client sécurisé, modèle de données, API externes (PHP, SQL).</p></div>
-        <div class="project"><b data-i18n="p2.title">Puissance 4 en Wi-Fi</b><span class="tag" data-i18n="p2.tag">ESP32</span><p data-i18n="p2.text">Deux cartes ESP32 avec matrices LED : communication ESP-NOW, gestion des tours et détection de victoire.</p></div>
-        <div class="project"><b data-i18n="p3.title">Site de restaurant</b><span class="tag" data-i18n="p3.tag">HTML / CSS</span><p data-i18n="p3.text">Analyse du besoin client, arborescence et intégration d'un site responsive de 11 pages.</p></div>
-        <div class="project"><b data-i18n="p4.title">Livre interactif</b><span class="tag" data-i18n="p4.tag">C++ / Qt</span><p data-i18n="p4.text">Application de bureau pour écrire et jouer un livre dont vous êtes le héros, avec export en site web.</p></div>
-      </div>
-    </section>
+      <section data-block="education">
+        <h2 data-i18n="edu.title">Formation</h2>
+        <div class="school"><b data-i18n="edu.but">BUT Informatique</b><span data-i18n="edu.but.school">IUT Lyon 1 · Bourg-en-Bresse</span><span data-i18n="edu.but.text">2025 - 2028 · Web, bases de données, tests</span></div>
+        <div class="school"><b data-i18n="edu.bac">Bac STI2D</b><span data-i18n="edu.bac.school">Lycée de la Plaine de l'Ain, Ambérieu-en-Bugey</span><span>2025</span></div>
+      </section>
+    </aside>
 
+    <div class="main">
+
+      <section data-block="profile">
+        <h2 data-i18n="profile.title">Profil &amp; motivation</h2>
+        <p class="profile" data-i18n="profile.text">Ancien champion d'Afrique de karaté, j'ai gardé du sport de haut niveau la <strong>rigueur</strong> et le <strong>goût du travail bien fini</strong>. Étudiant en BUT Informatique, je conçois des <strong>applications web complètes</strong>, de la base de données à l'interface, et j'utilise l'IA de façon maîtrisée pour gagner en efficacité.</p>
+      </section>
+
+      <section data-block="experience">
+        <h2 data-i18n="exp.title">Expérience professionnelle</h2>
+
+        <article class="job">
+          <div class="job__top"><h3 data-i18n="j1.title">Opérateur de production <em>(intérim)</em></h3><span class="date" data-i18n="j1.date">Juillet 2026</span></div>
+          <p class="job__where" data-i18n="j1.where">Caps Packaging · flacons plastique · Ain</p>
+          <ul>
+            <li data-i18n="j1.l1">Conduite de plusieurs souffleuses en autonomie en milieu industriel.</li>
+            <li data-i18n="j1.l2">Contrôle qualité toutes les 2 à 4 h et suivi de la production.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job__top"><h3 data-i18n="j2.title">Ouvrier agricole polyvalent</h3><span class="date" data-i18n="j2.date">Été 2025</span></div>
+          <p class="job__where" data-i18n="j2.where">D. Gutzwiller Group · Domaine du Grand Kohlberg, Alsace</p>
+          <ul>
+            <li data-i18n="j2.l1">Entretien de plus de 60 hectares en autonomie.</li>
+            <li data-i18n="j2.l2">Conduite de tracteurs et maintenance préventive des machines.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job__top"><h3 data-i18n="j3.title">Opérateur en affinerie de fromages</h3><span class="date" data-i18n="j3.date">Été 2023</span></div>
+          <p class="job__where" data-i18n="j3.where">Fromagerie Antony · Vieux-Ferrette, Alsace</p>
+          <ul>
+            <li data-i18n="j3.l1">Contrôle qualité des produits selon des normes strictes.</li>
+            <li data-i18n="j3.l2">Préparation et expédition des commandes clients.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job__top"><h3 data-i18n="j5.title">Serveur</h3><span class="date" data-i18n="j5.date">Étés 2020 et 2021</span></div>
+          <p class="job__where" data-i18n="j5.where">Sótano Seafood &amp; Sushi · Le Cap, Afrique du Sud</p>
+          <ul>
+            <li data-i18n="j5.l1">Accueil, service et gestion des commandes dans un restaurant très fréquenté.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job__top"><h3 data-i18n="j4.title">Coach de tennis</h3><span class="date">2019 - 2021</span></div>
+          <p class="job__where" data-i18n="j4.where">MTG Tennis · Le Cap, Afrique du Sud</p>
+          <ul>
+            <li data-i18n="j4.l1">Encadrement de 30 jeunes par saison, avec des explications adaptées.</li>
+            <li data-i18n="j4.l2">Organisation et animation des entraînements hebdomadaires.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section data-block="projects">
+        <h2 data-i18n="projects.title">Projets</h2>
+        <div class="projects">
+          <div class="project"><div class="project__top"><b data-i18n="p1.title">Kliento</b><span class="tag" data-i18n="p1.tag">En cours</span></div><p data-i18n="p1.text">Application métier de gestion des clients et des factures : portail client sécurisé, modèle de données, API externes (PHP, SQL).</p></div>
+          <div class="project"><div class="project__top"><b data-i18n="p2.title">Puissance 4 en Wi-Fi</b><span class="tag" data-i18n="p2.tag">ESP32</span></div><p data-i18n="p2.text">Deux cartes ESP32 avec matrices LED : communication ESP-NOW, gestion des tours et détection de victoire.</p></div>
+          <div class="project"><div class="project__top"><b data-i18n="p3.title">Site de restaurant</b><span class="tag" data-i18n="p3.tag">HTML / CSS</span></div><p data-i18n="p3.text">Analyse du besoin client, arborescence et intégration d'un site responsive de 11 pages.</p></div>
+          <div class="project"><div class="project__top"><b data-i18n="p4.title">Livre interactif</b><span class="tag" data-i18n="p4.tag">C++ / Qt</span></div><p data-i18n="p4.text">Application de bureau pour écrire et jouer un livre dont vous êtes le héros, avec export en site web.</p></div>
+        </div>
+      </section>
+
+    </div>
   </div>
 </main>
 
-<!-- Traduction : chargée en fin de page (sans defer) pour passer en anglais
-     avant le premier affichage -->
-<script src="js/i18n.js?v=20261117"></script>
+<script src="js/i18n.js?v=20261129"></script>
 </body>
 </html>

@@ -55,9 +55,9 @@
     /* Centres d'intérêt */
     "int.title": "Interests",
     "int.karate": "Karate",
-    "int.k1": "African Champion 2018",
+    "int.k1": "African Champion 2019",
     "int.k2": "South African Champion 2015 - 2020",
-    "int.k3": "World Championships, Sweden 2019",
+    "int.k3": "World Championships, Sweden 2018",
     "int.t1": "South African Champion 2016 - 2019",
     "int.other": "Other interests",
     "int.o1": "Competitive handball, sports associations",
@@ -74,8 +74,8 @@
     "edu.bac.school": "French high-school diploma, engineering &amp; technology · Lycée de la Plaine de l'Ain",
 
     /* En-tête */
-    "head.sub": "Computer Science student · IUT Lyon 1, France",
-    "head.status": "<i></i>Internship / work placement · 12 April - 18 June 2027",
+    "head.role": "Full-stack<br>development",
+    "head.obj": "Internship · 12 April - 18 June 2027 · web development, applications, AI or UI/UX",
 
     /* Profil */
     "profile.title": "Profile &amp; motivation",
@@ -132,12 +132,12 @@
      Chaque bloc est repéré dans index.html par data-block="nom". */
   const LAYOUT = {
     fr: {
-      side: ['contact', 'skills-tech', 'skills-soft', 'languages', 'interests', 'education'],
+      side: ['skills-tech', 'skills-soft', 'languages', 'interests', 'education'],
       main: ['profile', 'experience', 'projects'],
     },
     en: {
-      side: ['contact', 'profile', 'education', 'skills-tech', 'skills-soft', 'languages', 'interests'],
-      main: ['projects', 'experience'],
+      side: ['skills-tech', 'skills-soft', 'languages', 'interests', 'education'],
+      main: ['profile', 'experience', 'projects'],
     },
   };
 
